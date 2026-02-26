@@ -1,5 +1,6 @@
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/3dc1ef53-1fcd-4102-bed8-77968d19b15b" />
-本專題透過ESP32實時監測環境的溫濕度，並且記錄到後台。<br>
+<img width="3840" height="2160" alt="520363565-3dc1ef53-1fcd-4102-bed8-77968d19b15b" src="https://github.com/user-attachments/assets/2550198e-fee3-4176-953e-1daa2323ecc5" />
+本專題透過ESP32實時監測環
+境的溫濕度，並且記錄到後台。<br>
 當下數據與歷史數據可以隨時在使用者的終端裝置上看到<br>
 並且會以生成式人工智慧，結合當下中央氣象局公告的實時室外天氣資訊<br>
 給予使用者在當下「有用」的建議，詳見幻燈片。<br>
@@ -14,6 +15,7 @@ App採用的技術是Kotlin語言搭配Jetpack Compose。<br>
 同時支援藍牙與網際網路遠端查看(含溫濕度歷程圖表)<br>
 因此，在沒有網際網路連線的情況下可以查看溫濕度實時變化<br>
 並且，在接入網際網路連線的情況下可以遠端監控溫濕度變化及回顧溫濕度歷程<br>
-<img width="3616" height="2160" alt="image" src="https://github.com/user-attachments/assets/19b259cb-0dd2-4d37-9f1e-68e66b737c60" />
+<img width="3616" height="2160" alt="520364146-19b259cb-0dd2-4d37-9f1e-68e66b737c60" src="https://github.com/user-attachments/assets/8146ebf2-c36e-47a0-85fe-b979c03404bb" />
+
 
 
